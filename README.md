@@ -9,7 +9,7 @@ I'm a 16y/o fullstack software engineer who specializes in Python, AI/LLMs and R
 - Automation
 - Reverse Engineering
 
-## 📊 Focus Areas
+## 👀 Focus Areas
 AI/ML • Cryptocurrency & Trading • Cybersecurity • APIs • Reverse Engineering
 
 ## 🌱 Tech Stack
